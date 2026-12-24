@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="el"><head><meta charset="utf-8">
+<title>Baby bet της Μίνας</title>
+<meta name="claude:search" content="Παιχνίδι baby bet στα ελληνικά: ο κάθε παίκτης μαντεύει το διήμερο της γέννησης, με ώρα και βάρος για την ισοπαλία, στέλνει το στοίχημα στο WhatsApp και βλέπει κατάταξη. Γαλάζιος ουρανός με πελαργό και καρτούν γυναίκας που χαιρετάει πάνω από ημερολόγιο. Baby shower game, birth date guessing pool.">
+<meta property="og:title" content="Πότε θα γεννήσει η Μίνα;">
+<meta property="og:description" content="Διάλεξε διήμερο και βάλε το στοίχημά σου.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Commissioner:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#8ed4ea,#0f3a4a);--low:light-dark(#d9f2f7,#17505f);--ink:light-dark(#12303b,#eefafd);--card:light-dark(#fff,#0c2c38);--soft:light-dark(#e6f5f9,#1b4856);--line:light-dark(#5b8794,#7fb0bf);--red:light-dark(#c9301c,#ff8370);--on:light-dark(#fff,#2a0a05);--cloud:light-dark(#fff,#2a6272)}
+@supports not (color:light-dark(red,red)){:root{--sky:#8ed4ea;--low:#d9f2f7;--ink:#12303b;--card:#fff;--soft:#e6f5f9;--line:#5b8794;--red:#c9301c;--on:#fff;--cloud:#fff}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--low);color:var(--ink);font:16px/1.5 Commissioner,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Comfortaa,Commissioner,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:25px}p{margin:0}
+.w{max-width:760px;margin:auto;padding-inline:16px}
+button,.btn{font-family:inherit;font-size:16px;line-height:1.2;font-weight:700;min-height:48px;padding:12px 18px;border:0;border-radius:16px;background:var(--soft);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;text-align:center}
+.go{background:var(--red);color:var(--on)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+input,textarea{font-family:inherit;font-size:16px;line-height:1.4;color:var(--ink);background:var(--soft);border:1.5px solid var(--line);border-radius:14px;padding:11px 13px;width:100%;min-height:48px}
+input[type=range]{accent-color:var(--red);padding:0;border:0;background:none;min-height:44px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{background:linear-gradient(var(--sky),var(--low));overflow:hidden}
+header .w{position:relative;padding-top:26px}
+h1{font-size:clamp(33px,8.5vw,52px);max-width:9.5em}
+header p{margin-top:10px;max-width:27em;font-size:17px}
+header svg{display:block;width:calc(100% + 32px);height:auto;margin:14px -16px 0;overflow:visible}
+.fly{animation:bob 4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-9px)}}
+.run{transform:translateX(330px);animation:run 9s linear -4.6s infinite}@keyframes run{from{transform:translateX(-120px)}to{transform:translateX(860px)}}
+.hop{animation:hop .3s ease-in-out infinite alternate}@keyframes hop{to{transform:translateY(-7px)}}
+.lA{transform:rotate(-38deg);animation:leg .3s ease-in-out infinite alternate}.lB{transform:rotate(42deg);animation:leg .3s ease-in-out infinite alternate-reverse}@keyframes leg{from{transform:rotate(-46deg)}to{transform:rotate(50deg)}}
+.swA,.swB{animation:sw .3s ease-in-out infinite alternate}.swB{animation-direction:alternate-reverse}@keyframes sw{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+.sock{animation:hop .45s ease-in-out infinite alternate}
+.sway{transform-origin:112px 150px;animation:sway 5s ease-in-out infinite}@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2.5deg)}}
+.blink{transform-origin:112px 88px;animation:blink 4s infinite}@keyframes blink{0%,94%,100%{transform:none}97%{transform:scaleY(.1)}}
+.wave{transform-origin:40px 236px;animation:wave 1.4s ease-in-out infinite}@keyframes wave{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(9deg)}}
+</style>
+<header><div class="w">
+<h1>Πότε θα γεννήσει η Μίνα;</h1>
+<p id="count">Κερδίζει όποιος πέσει πιο κοντά στο διήμερο.</p>
+<svg viewBox="0 -50 720 440" role="img" aria-label="Πελαργός φέρνει ένα μωρό στη Μίνα και από κάτω ένας άντρας τρέχει φορτωμένος με βαλίτσες και μωρουδιακά">
+<g fill="var(--cloud)"><path opacity=".6" d="M20 120q4-28 34-26 14-30 46-18 26 6 24 28 28-2 28 18H20z"/><path d="M-900 222H1700v190H-900z"/><path d="M-10 250v-34q24-36 66-20 26-40 74-20 30-26 66 4 40-24 74 8 44-28 84 4 40-32 82-2 38-26 72 4 40-30 78-2 40-24 70 8 44-16 74 20v32z"/></g>
+<clipPath id="ph"><circle cx="588" cy="88" r="112"/></clipPath><circle cx="588" cy="88" r="121" fill="#fff"/><g clip-path="url(#ph)"><g transform="translate(476 -24)">
+<rect width="224" height="224" fill="#ef7f6d"/><path d="M36 0v62M60 0v34M170 0v40M190 0v84M205 0v56" stroke="#a8463a" stroke-width="3"/><path d="M36 62v34M60 34v22M170 40v26M190 84v30M205 56v24" stroke="#fff3dc" stroke-width="5" stroke-linecap="round"/>
+<g class="sway">
+<path d="M112 32C76 30 62 56 62 86c0 26-12 36-14 58-2 20 14 34 34 32h60c20 2 36-12 34-32-2-22-14-32-14-58 0-30-14-56-50-54z" fill="#4a261b"/>
+<path d="M56 136c-4 16 6 30 20 34-8-14-8-30-2-44zM168 136c4 16-6 30-20 34 8-14 8-30 2-44z" fill="#6d3b2a"/>
+</g>
+<path d="M22 236c0-46 24-66 62-72h56c38 6 62 26 62 72z" fill="#fffdf9"/>
+<path d="M150 166c32 8 52 28 52 70h-22c0-34-8-56-30-70z" fill="#e6dcd6"/>
+<path d="M70 196v40M84 200v36M98 204v32M112 205v31M126 204v32M140 200v36M154 196v40" stroke="#e3d8d1" stroke-width="2.5"/><path d="M78 164q34 42 68 0l-12-8H90z" fill="#f3c3a6"/><path d="M78 164q34 42 68 0" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="1 7" stroke-linecap="round"/>
+<path d="M98 122h28v32q-14 10-28 0z" fill="#e8ab8a"/><path d="M94 147q18 9 36 0v13q-18 9-36 0z" fill="#fff"/><path d="M94 160q18 9 36 0" fill="none" stroke="#e6dcd6" stroke-width="2"/>
+<g fill="#fff" stroke="#eadfd9" stroke-width="1.5"><path d="M46 184q-12-4-6-13-4-11 9-11 3-10 14-5 9-7 15 3 9 3 4 12-3 12-15 10-9 9-21 4z"/><path d="M178 184q12-4 6-13 4-11-9-11-3-10-14-5-9-7-15 3-9 3-4 12 3 12 15 10 9 9 21 4z"/></g>
+<g class="sway">
+<path d="M76 84c0-30 14-44 36-44s36 14 36 44c0 30-16 52-36 52S76 114 76 84z" fill="#f8cdb0"/>
+<circle cx="88" cy="104" r="8" fill="#f08a78" opacity=".4"/><circle cx="136" cy="104" r="8" fill="#f08a78" opacity=".4"/>
+<g class="blink"><ellipse cx="97" cy="88" rx="5" ry="6.5" fill="#2f1a13"/><ellipse cx="127" cy="88" rx="5" ry="6.5" fill="#2f1a13"/><circle cx="99" cy="85.5" r="1.8" fill="#fff"/><circle cx="129" cy="85.5" r="1.8" fill="#fff"/></g>
+<path d="M88 84q8-8 16-1M120 83q8-7 16 1" fill="none" stroke="#2f1a13" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M88 73q8-6 17-2M119 71q9-4 17 2" fill="none" stroke="#5a2f22" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M112 92q-5 9 1 10" fill="none" stroke="#d98f70" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M97 109q15 5 30 0-3 16-15 16t-15-16z" fill="#b93a3c"/><path d="M100 111q12 3 24 0-1 5-12 5t-12-5z" fill="#fff"/>
+<path d="M134 36c-42-12-70 14-68 56 0 10 0 18-4 28 14-6 17-18 18-32 26-6 46-24 54-52z" fill="#5a2f22"/>
+<path d="M130 36c22 2 30 24 29 54 0 12 0 20 4 30-14-6-17-18-18-32-2-22-8-36-15-52z" fill="#5a2f22"/>
+<path d="M122 44c-10 18-26 28-46 34M112 41c-18 2-30 12-36 26M140 46c8 10 11 24 12 38" fill="none" stroke="#8a5038" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g transform="translate(6 -30) scale(1.12)"><g class="wave"><path d="M22 236l2-48 24-2 14 90h-40z" fill="#fffdf9" stroke="#e6dcd6" stroke-width="2"/><path d="M22 188q14-7 28-2v9q-14-4-28 2z" fill="#fff" stroke="#e6dcd6" stroke-width="2"/>
+<g transform="translate(72 0) scale(-1 1)"><g fill="none" stroke="#f8cdb0" stroke-width="7" stroke-linecap="round"><path d="M29 170l-5-17M34 168l-1-21M40 168l4-19M45 172l8-14M28 176l-10-7"/></g><path d="M25 168q11-6 23 1l-1 18q-11-4-21 0z" fill="#f8cdb0"/></g></g></g>
+</g></g>
+<g transform="translate(-136 0)"><g class="fly">
+<path d="M270 96L176 84l6 13-22 5 24 8-8 13z" fill="#1d2b31"/>
+<path d="M262 112L150 134M262 118L154 144" stroke="#e8432e" stroke-width="5" stroke-linecap="round"/>
+<path d="M238 100c30-24 86-26 124-6 22 10 42 4 60-14l14 14c-22 32-56 44-96 42-46 0-82-12-102-36z" fill="#fff"/>
+<path d="M238 100c20 24 56 36 102 36 40 2 74-10 96-42l-6-6c-24 24-54 32-90 30-40-2-74-6-102-18z" fill="#cfe3ea"/>
+<path d="M352 98C330 44 290 14 226 6c8 12 14 18 24 24-12 0-18 0-28-3 10 16 20 24 34 30-10 2-16 2-24 1 24 26 60 42 92 46z" fill="#1d2b31"/>
+<path d="M356 100c-8-40-34-70-78-84 8 40 24 70 50 86z" fill="#fff"/>
+<circle cx="436" cy="80" r="19" fill="#fff"/><circle cx="441" cy="75" r="3.4" fill="#1d2b31"/>
+<path d="M450 70l74 22-76 2z" fill="#e8432e"/><path d="M449 83l75 9-76 2z" fill="#b92d1b"/>
+<path d="M508 90q-26 24-30 56h72q-6-34-34-56z" fill="#ffd0c4"/><path d="M516 90q28 22 34 56h-20q0-34-14-56z" fill="#f3ab9a"/>
+<ellipse cx="514" cy="150" rx="42" ry="28" fill="#ffd0c4"/><path d="M480 166q34 24 70-4 8-10 5-20-20 30-75 24z" fill="#f3ab9a"/>
+<circle cx="510" cy="134" r="18" fill="#f6c49c"/><path d="M501 134q3 4 6 0M513 134q3 4 6 0M506 142q4 4 8 0" stroke="#5a3020" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M508 117q8-6 5 5" stroke="#5a3020" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</g></g>
+<path d="M-900 382H1700" stroke="var(--low)" stroke-width="5" stroke-dasharray="46 30" stroke-linecap="round"/>
+<g class="run"><g transform="translate(0 354) scale(1.12)"><g class="hop">
+<g transform="translate(20 -74) scale(.78)"><g class="swB"><path d="M0 0l26 24" stroke="#d99a78" stroke-width="9" stroke-linecap="round"/><path d="M19 27q8-10 16 0" fill="none" stroke="#7d2f45" stroke-width="4"/><rect x="4" y="27" width="48" height="36" rx="7" fill="#d9577c"/><path d="M14 27v36M42 27v36" stroke="#a93a5b" stroke-width="4"/></g></g>
+<g transform="translate(-2 -46) scale(1.36)"><g class="lB"><path d="M0 0q9 14 5 22 -3 9-6 16" fill="none" stroke="#26394a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M-6 36h9q11 2 12 10H-6z" fill="#b92d1b"/></g></g>
+<g><path d="M-44-92l-3-15h12l-2 15z" fill="#fff" stroke="#4fb3d1" stroke-width="2"/><path d="M-45-107q5-11 9 0z" fill="#f2b45c"/><path d="M-46-99h10" stroke="#8ed4ea" stroke-width="5"/>
+<g fill="#b9794a"><circle cx="-28" cy="-118" r="5"/><circle cx="-12" cy="-118" r="5"/><circle cx="-20" cy="-108" r="12"/></g><ellipse cx="-20" cy="-104" rx="5.5" ry="4" fill="#ecc79f"/><circle cx="-24" cy="-111" r="1.7" fill="#2b1d18"/><circle cx="-16" cy="-111" r="1.7" fill="#2b1d18"/><circle cx="-20" cy="-105.5" r="1.6" fill="#2b1d18"/>
+<rect x="-52" y="-94" width="44" height="50" rx="13" fill="#f7a8bd"/><rect x="-48" y="-70" width="30" height="20" rx="6" fill="#e2809b"/><path d="M-33-55l-6-6q-1-6 6-3 7-3 6 3z" fill="#fff"/></g>
+<g transform="translate(0 -46) scale(1.36)"><g class="lA"><path d="M0 0q9 14 5 22 -3 9-6 16" fill="none" stroke="#34506a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M-6 36h9q11 2 12 10H-6z" fill="#e8432e"/></g></g>
+<path d="M-12-44q-6-20 2-36 14-10 26 0 8 16 0 36-14 6-28 0z" fill="#7b8258"/><path d="M-12-44q-5-18 1-33 4 20 22 35-12 2-23-2z" fill="#646b45"/>
+<path d="M2-86h16v10q-8 6-16 0z" fill="#dc9c79"/>
+<g class="nod"><ellipse cx="14" cy="-108" rx="24" ry="26" fill="#f2bf9f"/><path d="M-8-104q-2 16 8 24 12 8 24 3 12-6 13-21-8-6-15-5-10 0-14 4-6-2-8-10z" fill="#3f342e"/><path d="M12-91q9 6 17-2-2 9-9 9-6 0-8-7z" fill="#fff"/>
+<circle cx="-6" cy="-105" r="5.5" fill="#e8ab8a"/><circle cx="17" cy="-112" r="2.8" fill="#2b1d18"/><circle cx="30" cy="-112" r="2.8" fill="#2b1d18"/><path d="M12-120q5-4 9-1M27-121q4-3 8 1" fill="none" stroke="#3f342e" stroke-width="2.8" stroke-linecap="round"/><path d="M25-109q7 5 0 7" fill="none" stroke="#cf8765" stroke-width="2.2" stroke-linecap="round"/><path d="M-1-124q5-8 13-8" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".7"/></g>
+<g transform="translate(-6 -72) scale(.8)"><g class="swA"><path d="M0 0l-8 26" stroke="#f2bf9f" stroke-width="10" stroke-linecap="round"/><path d="M1-2l-3 11" stroke="#8b9366" stroke-width="15" stroke-linecap="round"/><path d="M-17 30q8-10 17 0" fill="none" stroke="#1f5a66" stroke-width="4"/><rect x="-36" y="30" width="54" height="36" rx="7" fill="#2f8b98"/><path d="M-25 30v36M7 30v36" stroke="#1f5a66" stroke-width="4"/><path d="M-9 57l-8-8q-1-8 8-4 9-4 8 4z" fill="#ffd0dc"/></g></g>
+<g fill="none" stroke="#4fb3d1" stroke-width="3" stroke-linecap="round"><path d="M-18-134l-7-5M-8-141l-4-8"/></g>
+</g></g>
+<g class="sock" ><path d="M-92 320h12v14q9 2 9 9h-15q-6-1-6-8z" fill="#f7a8bd"/><path d="M-92 323h12" stroke="#fff" stroke-width="4"/></g>
+</g>
+</svg>
+</div></header>
+
+<style>
+main{display:grid;gap:18px;padding-block:18px 48px}
+section{background:var(--card);border-radius:26px;padding:20px 16px}
+.cal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:7px;margin-top:14px;position:relative}
+.cal b{grid-column:1/-1;margin-top:6px}
+.day{display:block;grid-column:span 4;height:84px;padding:9px 2px 4px;border-radius:13px;font-size:20px;line-height:1.1;text-align:center}.day.q{grid-column:span 3}@media(max-width:350px){.day.q{grid-column:span 6}}.day small{display:block;font-size:13px;font-weight:400;margin-top:2px}
+.day:disabled{opacity:.45;cursor:default}
+.day[aria-pressed=true]{background:var(--red);color:var(--on)}
+.day span{display:flex;justify-content:center;margin-top:3px;font-size:13px;align-items:center}
+.day svg{width:21px;height:21px;margin-inline:-3px}
+.f{display:grid;gap:18px;margin-top:20px}
+.f label,.f legend{font-weight:700;padding:0;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+output{font:700 25px/1.2 Comfortaa,sans-serif;color:var(--red)}
+fieldset{border:0;margin:0;padding:0}
+.av{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:8px;max-width:420px}
+.av label{display:block;position:relative;cursor:pointer}.av input{position:absolute;opacity:0;inset:0;height:100%}
+.av svg{width:100%;display:block;border-radius:16px;padding:4px;border:3px solid transparent}
+.av input:checked+svg{border-color:var(--red);background:var(--soft)}.av input:focus-visible+svg{outline:3px solid var(--ink)}
+.err{color:var(--red);font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:10px}.row>*{flex:1 1 170px}
+.sent{margin-top:18px;padding:16px;border-radius:18px;background:var(--soft);display:grid;gap:12px}.sent button{background:var(--card)}
+</style>
+<main class="w">
+<section aria-labelledby="h-bet"><h2 id="h-bet">Το στοίχημά σου</h2>
+<p class="sub">Διάλεξε διήμερο. Αν ισοπαλήσετε, μετράει η ώρα και μετά το βάρος.</p>
+<div class="cal" id="cal"></div>
+<form class="f" id="form" novalidate>
+<div><label for="time">Ώρα, για την ισοπαλία <output id="timeO" for="time"></output></label><input type="range" id="time" min="0" max="1425" step="15" value="510"></div>
+<div><label for="kg">Βάρος, αν χρειαστεί κι αυτό <output id="kgO" for="kg"></output></label><input type="range" id="kg" min="2000" max="5000" step="50" value="3300"></div>
+<div><label for="name">Το όνομά σου</label><input id="name" maxlength="20" autocomplete="given-name" style="margin-top:8px"></div>
+<fieldset><legend>Διάλεξε ζωάκι</legend><div class="av" id="av"></div></fieldset>
+<p class="err" id="err" role="alert" hidden></p>
+<button class="go">Κλείδωσε το στοίχημα</button>
+</form>
+<div class="sent" id="sent" hidden><p id="sentT" role="status"></p><div class="row"><a class="btn go" id="wa" target="_blank" rel="noopener">Στείλ’ το στο WhatsApp</a><button id="copy" type="button">Αντιγραφή</button></div></div>
+</section>
+
+<style>
+#list{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+#list li{display:flex;align-items:center;gap:11px;background:var(--soft);border-radius:18px;padding:8px 6px 8px 10px}
+#list li.win{background:var(--red);color:var(--on)}
+#list svg{width:46px;flex:none}#list div{flex:1;line-height:1.35;overflow-wrap:anywhere}#list strong{font-size:18px;display:block}
+#list button{background:none;color:inherit;font-size:14px;padding:8px;font-weight:600;text-decoration:underline}
+.sub{margin-top:8px}.gap{margin-top:16px}
+#undo{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+details{margin-top:14px}summary{font-weight:700;cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline}
+details .in{display:grid;gap:12px;padding-top:6px}
+footer{text-align:center;font-size:14px}
+</style>
+<section aria-labelledby="h-all"><h2 id="h-all">Οι παίκτες</h2>
+<p class="sub" id="info" role="status"></p>
+<ul id="list"></ul>
+<p id="undo" hidden><span id="undoT"></span><button id="undoB" type="button">Αναίρεση</button></p>
+<div class="row gap" id="shareRow"><a class="btn go" id="waAll" target="_blank" rel="noopener">Στείλε τον πίνακα</a><button id="copyAll" type="button">Αντιγραφή πίνακα</button></div>
+<details id="dPaste"><summary>Πρόσθεσε στοιχήματα από το WhatsApp</summary><div class="in">
+<label for="paste">Αντίγραψε τα μηνύματα των άλλων, όσα θέλεις μαζί, και επικόλλησέ τα εδώ.</label>
+<textarea id="paste" rows="4"></textarea><p id="pasteM" role="status" class="err"></p><button id="pasteB" type="button">Πρόσθεσέ τα</button></div></details>
+</section>
+
+<section aria-labelledby="h-born"><h2 id="h-born">Γεννήθηκε;</h2><p class="sub">Γράψε πότε ήρθε το μωρό για να βγει ο νικητής.</p>
+<form class="f" id="born" novalidate><div class="row"><div><label for="bd">Ημερομηνία</label><input type="date" id="bd" min="2026-12-24" max="2027-02-28"></div><div><label for="bt">Ώρα</label><input type="time" id="bt"></div><div><label for="bw">Βάρος σε γραμμάρια</label><input type="number" id="bw" inputmode="numeric" min="500" max="7000" placeholder="προαιρετικό"></div></div>
+<p class="err" id="bornE" role="alert" hidden></p>
+<div class="row"><button class="go">Βγάλε νικητή</button><button type="button" id="bornX" hidden>Καθάρισε το αποτέλεσμα</button></div></form></section>
+<footer>Τα στοιχήματα μένουν στο κινητό σου. Οι άλλοι βλέπουν μόνο ό,τι στέλνεις.</footer>
+</main>
+
+<script>
+{
+const LINK=location.hostname.endsWith('.github.io')?location.origin+location.pathname:'https://claude.ai/artifact/9dYfdZrs5W8LXpp4iobYYu';// διεύθυνση της σελίδας, μπαίνει στα μηνύματα
+const DB='https://babybet-23122-default-rtdb.europe-west1.firebasedatabase.app/';// διεύθυνση της Firebase Realtime Database
+const LIVE=!!DB&&(location.hostname.endsWith('.github.io')||location.hostname=='localhost');
+const FIRST=[2026,11,24],LAST=[2027,0,18],KEY='babybet-mina-v1',DAY=864e5;
+const $=i=>document.getElementById(i),p2=n=>String(n).padStart(2,'0');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const DN=['Κυριακή','Δευτέρα','Τρίτη','Τετάρτη','Πέμπτη','Παρασκευή','Σάββατο'],MN=['Ιανουαρίου','Φεβρουαρίου','Μαρτίου','Απριλίου','Μαΐου','Ιουνίου','Ιουλίου','Αυγούστου','Σεπτεμβρίου','Οκτωβρίου','Νοεμβρίου','Δεκεμβρίου'];
+const ANI=['αρκουδάκι','λαγουδάκι','γατούλα','κοτοπουλάκι','βατραχάκι','ποντικάκι'];
+const COL=['#c98b5a','#f3c9d3','#f2a65a','#ffd84d','#8cc96b','#b9b6c9'];
+const face=k=>{const c=COL[k],e=[
+`<circle cx="13" cy="15" r="8"/><circle cx="47" cy="15" r="8"/>`,
+`<ellipse cx="21" cy="13" rx="6" ry="14"/><ellipse cx="39" cy="13" rx="6" ry="14"/>`,
+`<path d="M10 30L12 5l18 12zM50 30L48 5 30 17z"/>`,
+`<path d="M27 14q-6-10 1-12 2 4 2 8 2-6 7-6 0 8-6 10z"/>`,
+`<circle cx="17" cy="16" r="9"/><circle cx="43" cy="16" r="9"/>`,
+`<circle cx="11" cy="17" r="11"/><circle cx="49" cy="17" r="11"/>`][k],y=k==4?15:32,a=k==4?17:22;
+return `<svg viewBox="0 0 60 60" aria-hidden="true"><g fill="${c}">${e}<circle cx="30" cy="35" r="22"/></g><g fill="#2b1d18"><circle cx="${a}" cy="${y}" r="3"/><circle cx="${60-a}" cy="${y}" r="3"/></g><g fill="#e8432e" opacity=".35"><circle cx="16" cy="41" r="4"/><circle cx="44" cy="41" r="4"/></g>${k==3?'<path d="M24 37h12l-6 8z" fill="#e8702e"/>':'<path d="M25 42q5 6 10 0" fill="none" stroke="#2b1d18" stroke-width="2.4" stroke-linecap="round"/>'}</svg>`};
+const utc=a=>Date.UTC(...a),now=()=>{const d=new Date();return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())};
+const hm=m=>p2(m/60|0)+':'+p2(m%60);
+const dm=t=>{const d=new Date(t);return d.getUTCDate()+' '+MN[d.getUTCMonth()]};
+const long=t=>DN[new Date(t).getUTCDay()]+' '+dm(t);
+const snap=t=>utc(FIRST)+Math.floor((t-utc(FIRST))/DAY/2)*2*DAY;
+const pair=t=>new Date(t).getUTCDate()+'–'+dm(t+DAY);
+const num=t=>p2(new Date(t).getUTCDate())+'-'+num1(t+DAY),num1=t=>{const d=new Date(t);return p2(d.getUTCDate())+'/'+p2(d.getUTCMonth()+1)+'/'+d.getUTCFullYear()};
+const part=m=>m<360?'ξημερώματα':m<720?'πρωί':m<1020?'μεσημέρι':m<1260?'απόγευμα':'βράδυ';
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ς/g,'σ').trim();
+let S={bets:[],born:null,draft:{day:null,m:510,g:3300,name:'',a:0},mine:''},gone=null,net=LIVE?'Φορτώνω τα στοιχήματα…':'';
+const url=p=>DB.replace(/\/+$/,'')+'/babybet'+p+'.json';
+const keyOf=n=>encodeURIComponent(norm(n).replace(/[.#$\[\]\/\s\x00-\x1f\x7f]/g,'_'));
+async function pull(){const q=await fetch(url(''),{cache:'no-store'});if(!q.ok)throw 0;const d=await q.json()||{};
+ S.bets=Object.values(d.bets||{}).filter(valid);S.born=d.born||null;net='';all()}
+const push=(p,v)=>fetch(url(p),v===null?{method:'DELETE'}:{method:'PUT',body:JSON.stringify(v)});
+function live(){const go=()=>pull().catch(()=>{net='Δεν υπάρχει σύνδεση. Ξαναδοκιμάζω…';list()});
+ go();const es=new EventSource(url(''));es.addEventListener('put',go);es.addEventListener('patch',go);
+ addEventListener('online',go);document.addEventListener('visibilitychange',()=>document.hidden||go());setInterval(()=>document.hidden||go(),60000)}
+
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}}
+const valid=b=>b&&typeof b.name=='string'&&b.name&&[b.day,b.m,b.g].every(Number.isFinite)&&ANI[b.a];
+const put=b=>{const i=S.bets.findIndex(x=>norm(x.name)==norm(b.name));i<0?S.bets.push(b):S.bets[i]=b};
+const line=b=>`Baby bet | ${b.name} | ${num(b.day)} | ${hm(b.m)} | ${b.g} γρ | ${ANI[b.a]}`;
+const tail=()=>LINK?'\n\nΠαίξε κι εσύ: '+LINK:'';
+const gap=b=>Math.max(0,b.day-S.born.day,S.born.day-b.day-DAY)/DAY;
+const tgap=b=>{const d=Math.abs(b.m-S.born.m);return Math.min(d,1440-d)};
+const wgap=b=>S.born.g?Math.abs(b.g-S.born.g):0;
+const order=()=>[...S.bets].sort((a,b)=>S.born?gap(a)-gap(b)||tgap(a)-tgap(b)||wgap(a)-wgap(b):a.day-b.day||a.m-b.m);
+const off=n=>{const d=n/1440|0,h=n%1440/60|0,m=n%60;return [d&&(d==1?'1 μέρα':d+' μέρες'),h&&(h==1?'1 ώρα':h+' ώρες'),m&&m+' λεπτά'].filter(Boolean).join(' και ').replace(' και ',d&&h&&m?', ':' και ')||'ακριβώς στην ώρα'};
+const winners=o=>o.filter(b=>gap(b)==gap(o[0])&&tgap(b)==tgap(o[0])&&wgap(b)==wgap(o[0]));
+
+function cal(){const t=now(),a=utc(FIRST),z=utc(LAST),D=S.draft;
+ const W=['Κυ','Δε','Τρ','Τε','Πε','Πα','Σα'];let h='<b>Δεκέμβριος</b>';
+ for(let d=a;d<z;d+=2*DAY){const x=new Date(d),n=x.getUTCDate(),w=x.getUTCDay(),on=S.bets.filter(b=>b.day==d);
+  h+=(n==1?'<b>Ιανουάριος</b>':'')+`<button type="button" class="day${n>20?' q':''}" data-d="${d}" aria-pressed="${D.day==d}" ${d+DAY<t?'disabled':''} aria-label="${pair(d)}, στοιχήματα: ${on.length}">${n}–${n+1}<small>${W[w]}–${W[(w+1)%7]}</small><span>${on.length>2?face(on[0].a)+'&nbsp;+'+(on.length-1):on.map(b=>face(b.a)).join('')}</span></button>`}
+ $('cal').innerHTML=h}
+function sliders(){const D=S.draft;$('timeO').textContent=hm(D.m)+' '+part(D.m);$('kgO').textContent=(D.g/1000).toFixed(2).replace('.',',')+' κιλά'}
+function list(){const o=order(),w=S.born&&o.length?winners(o):[];
+ $('list').innerHTML=o.map(b=>`<li class="${w.includes(b)?'win':''}">${face(b.a)}<div><strong>${esc(b.name)}</strong>${pair(b.day)}, ${hm(b.m)}, ${b.g} γρ.${S.born?'<br>'+(gap(b)?'Έπεσε έξω '+off(gap(b)*1440):'Βρήκε το διήμερο')+'. Διαφορά στην ώρα: '+(tgap(b)?off(tgap(b)):'καμία'):''}</div>${LIVE?'':`<button type="button" data-x="${esc(b.name)}" aria-label="Σβήσε το στοίχημα: ${esc(b.name)}">Σβήσε</button>`}</li>`).join('');
+ $('info').textContent=net||(!o.length?'Κανένα στοίχημα ακόμα. Βάλε το πρώτο.':S.born?(w.length>1?'Ισοπαλία! Νικητές: ':'Νικητής: ')+w.map(b=>b.name).join(', ')+'. Το μωρό ήρθε '+long(S.born.day)+' στις '+hm(S.born.m)+'.':o.length==1?'1 στοίχημα μέχρι τώρα.':o.length+' στοιχήματα, από το πιο νωρίς στο πιο αργά.');
+ $('shareRow').hidden=!o.length;$('waAll').href=wa(board());$('bornX').hidden=!S.born;
+ $('undo').hidden=!gone;if(gone)$('undoT').textContent='Σβήστηκε: '+gone.name}
+const board=()=>{const o=order();return (S.born&&o.length?`Η Μίνα γέννησε ${long(S.born.day)} στις ${hm(S.born.m)}!\nΝίκη: ${winners(o).map(b=>b.name).join(', ')}\n\n`:'Πότε θα γεννήσει η Μίνα; Τα στοιχήματα ως τώρα:\n\n')+o.map(line).join('\n')+tail()};
+const wa=t=>'https://wa.me/?text='+encodeURIComponent(t);
+const mine=()=>S.bets.find(b=>b.name==S.mine);
+function sent(){const b=mine();$('sent').hidden=!b;if(b){$('sentT').textContent=`${b.name}, έπαιξες ${pair(b.day)}, ώρα ${hm(b.m)}. ${LIVE?'Το βλέπουν ήδη όλοι.':'Στείλ’ το στην ομάδα για να μετρήσει.'}`;$('wa').href=wa(line(b)+tail())}}
+function all(){cal();sliders();list();sent();save()}
+const err=(id,t)=>{$(id).textContent=t;$(id).hidden=!t};
+async function copy(btn,t){const old=btn.dataset.t||(btn.dataset.t=btn.textContent);try{await navigator.clipboard.writeText(t);btn.textContent='Αντιγράφηκε'}catch{btn.textContent='Δεν έγινε αντιγραφή'}setTimeout(()=>btn.textContent=old,2000)}
+
+function start(d){
+ let v=d&&d.S;if(!v)try{v=JSON.parse(localStorage.getItem(KEY))}catch{}
+ if(v){S={...S,...v,draft:{...S.draft,...v.draft}};S.bets=(S.bets||[]).filter(valid).map(b=>({...b,day:snap(b.day)}));if(S.draft.day)S.draft.day=snap(S.draft.day)}
+ if(S.draft.day&&S.draft.day+DAY<now())S.draft.day=null;
+ const D=S.draft;$('time').value=D.m;$('kg').value=D.g;$('name').value=D.name;
+ $('av').innerHTML=ANI.map((n,k)=>`<label><input type="radio" name="a" id="a${k}" value="${k}" aria-label="${n}" ${k==D.a?'checked':''}>${face(k)}</label>`).join('');
+ if(S.born){$('bd').value=new Date(S.born.day).toISOString().slice(0,10);$('bt').value=hm(S.born.m);$('bw').value=S.born.g||''}
+ if(d&&d.paste){$('paste').value=d.paste;$('dPaste').open=true}
+ const left=Math.round((utc(LAST)-now())/DAY);
+ if(left>=0)$('count').textContent=(left>1?`Μένουν ${left} μέρες ως τις 18 Ιανουαρίου.`:left?'Μένει 1 μέρα ως τις 18 Ιανουαρίου.':'Σήμερα είναι η τελευταία μέρα.')+' Κερδίζει όποιος πέσει πιο κοντά στο διήμερο.';
+ if(LIVE){S.bets=[];S.born=null;$('dPaste').hidden=true;$('wa').textContent='Πες το και στο WhatsApp';document.querySelector('footer').textContent='Τα στοιχήματα τα βλέπουν όσοι έχουν τον σύνδεσμο.'}
+ all();if(LIVE)live()}
+
+$('cal').onclick=e=>{const b=e.target.closest('.day');if(!b||b.disabled)return;S.draft.day=+b.dataset.d;for(const x of $('cal').querySelectorAll('.day'))x.setAttribute('aria-pressed',x==b);err('err','');save()};
+$('time').oninput=e=>{S.draft.m=+e.target.value;sliders();save()};
+$('kg').oninput=e=>{S.draft.g=+e.target.value;sliders();save()};
+$('name').oninput=e=>{S.draft.name=e.target.value;save()};
+$('av').onchange=e=>{S.draft.a=+e.target.value;save()};
+$('form').onsubmit=async e=>{e.preventDefault();const D=S.draft,n=D.name.replace(/[|\s]+/g,' ').trim();
+ if(!D.day){err('err','Διάλεξε πρώτα ένα διήμερο.');$('cal').scrollIntoView({block:'center'});return}
+ if(!n){err('err','Γράψε το όνομά σου.');$('name').focus();return}
+ err('err','');const bet={name:n,day:D.day,m:D.m,g:D.g,a:D.a};
+ if(LIVE){const b=$('form').querySelector('.go');if(b.disabled)return;b.disabled=true;b.textContent='Κλειδώνει…';
+  try{const q=await push('/bets/'+keyOf(n),bet);await pull().catch(()=>{});
+   if(!q.ok){err('err',S.born?'Το μωρό γεννήθηκε, τα στοιχήματα έκλεισαν.':S.bets.some(x=>keyOf(x.name)==keyOf(n))?'Υπάρχει ήδη στοίχημα με αυτό το όνομα. Αν είσαι άλλος, πρόσθεσε το επώνυμό σου.':'Το στοίχημα δεν έγινε δεκτό. Διάλεξε άλλο διήμερο.');return}
+  }catch{err('err','Δεν στάλθηκε. Έλεγξε τη σύνδεση και ξαναπάτα.');return}
+  finally{b.disabled=false;b.textContent='Κλείδωσε το στοίχημα'}}
+ put(bet);S.mine=n;all();$('sent').scrollIntoView({block:'center'})};
+$('copy').onclick=e=>{const b=mine();b&&copy(e.currentTarget,line(b)+tail())};
+$('copyAll').onclick=e=>copy(e.currentTarget,board());
+$('list').onclick=e=>{const n=e.target.dataset.x;if(n==null)return;gone=S.bets.find(b=>b.name==n);S.bets=S.bets.filter(b=>b!=gone);all()};
+$('undoB').onclick=()=>{if(gone)put(gone);gone=null;all()};
+$('pasteB').onclick=()=>{let c=0;
+ for(const r of $('paste').value.matchAll(/Baby bet\s*\|\s*([^|\n]{1,40}?)\s*\|\s*(\d\d)(?:-\d\d)?\/(\d\d)\/(\d{4})[\s|]+(\d\d):(\d\d)\s*\|\s*(\d{3,4}) γρ(?:\s*\|\s*([α-ωά-ώ]+))?/gi)){
+  const day=Date.UTC(+r[4],r[3]-1,+r[2]),m=r[5]*60+ +r[6];if(day<utc(FIRST)||day>utc(LAST)||m>1439)continue;
+  put({name:r[1].slice(0,20),day:snap(day),m,g:+r[7],a:Math.max(0,ANI.indexOf(r[8]))});c++}
+ $('pasteM').textContent=c?(c==1?'Μπήκε 1 στοίχημα.':'Μπήκαν '+c+' στοιχήματα.'):'Δεν βρήκα στοίχημα. Το μήνυμα πρέπει να έχει τη γραμμή που αρχίζει με «Baby bet».';
+ if(c){$('paste').value='';all()}};
+const saveBorn=async v=>{if(LIVE){try{const q=await push('/born',v);if(!q.ok)throw 0}catch{err('bornE','Δεν αποθηκεύτηκε. Έλεγξε τη σύνδεση και ξαναπάτα.');return false}}S.born=v;all();return true};
+$('born').onsubmit=async e=>{e.preventDefault();const d=$('bd').value,t=$('bt').value,g=+$('bw').value;
+ if(!d||!t){err('bornE','Χρειάζονται ημερομηνία και ώρα.');return}
+ if(!S.bets.length){err('bornE','Δεν υπάρχουν στοιχήματα ακόμα.');return}
+ err('bornE','');const[y,mo,da]=d.split('-'),[h,m]=t.split(':');if(await saveBorn({day:Date.UTC(+y,mo-1,+da),m:h*60+ +m,g}))$('h-all').scrollIntoView()};
+$('bornX').onclick=async()=>{if(await saveBorn(null))$('born').reset()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,paste:$('paste').value}));
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
